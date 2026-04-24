@@ -1,0 +1,16 @@
+{
+  "id": "better_french",
+  "name": "Better French",
+  "version": "0.0.1",
+  "capabilities": [
+    "patch",
+    "export"
+  ],
+  "dependencies": [],
+  "authors": [
+    "lucastucious"
+  ],
+  "description": "Better french localization",
+  "license": null,
+  "icon": null
+}
