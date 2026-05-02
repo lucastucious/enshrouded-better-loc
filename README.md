@@ -1,5 +1,7 @@
 # Better French Translate
 
+[![État de la traduction](http://weblate.pages.ferretforge.fr/widget/enshrouded-better-french/enshrouded-game/fr/svg-badge.svg)](http://weblate.pages.ferretforge.fr/engage/enshrouded-better-french/)
+
 A Lua mod script for dumping and applying game localization data as **one JSON file per language**.
 
 ## What this mod does
